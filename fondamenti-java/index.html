@@ -217,6 +217,10 @@ const CONCETTI = [
 
 /* risultato: "da solo", "con aiuto", "non finito", "in corso"   voto: 1-10 oppure null */
 const REGISTRO_BASE = [
+  { data: "2026-12-04", nome: "PATCH /api/accounts/me/fitet-card (Controller → Repository)", risultato: "con aiuto", errore: "Firma con /{id} invece dell'id dal token; risposta PlayerProfileDTO; accountMapper inesistente copiato da fuori", voto: 6 },
+  { data: "2026-12-04", nome: "DTO di richiesta per la tessera", risultato: "con aiuto", errore: "STRING invece di String; 🔁 getter, setter e costruttore confusi", voto: 5 },
+  { data: "2026-12-04", nome: "Query existsByFitetCardNumberAndIdNot", risultato: "con aiuto", errore: "", voto: 7 },
+  { data: "2026-12-04", nome: "4 casi Postman riportati con il JSON", risultato: "da solo", errore: "Primo giro col token dell'account sbagliato", voto: 7 },
   { data: "2026-12-03", nome: "Rifiuto → DISPUTED (disputedAt, disputedBy)", risultato: "con aiuto", errore: "🔁 setDisputedAt(getDisputedAt()): il setter vuole il valore nuovo; new Player() invece del player loggato", voto: 5 },
   { data: "2026-12-03", nome: "Chiamata a rejectMatch nel test", risultato: "con aiuto", errore: "🔁 Tipo al posto del valore nella chiamata", voto: 5 },
   { data: "2026-12-03", nome: "Enum CloseReason e ResolveAction", risultato: "con aiuto", errore: "Costanti non maiuscole; HttpStatus.CONTINUE al posto di CONFLICT", voto: 5 },
@@ -333,7 +337,7 @@ const VOTI_BASE = [
   { data: "2026-11-27", comprensione: 6.5, terminologia: 6, codice: null, chiarezza: 6 },
 ];
 
-const AGGIORNATO = "2026-12-03";
+const AGGIORNATO = "2026-12-04";
 </script>
 
 <script>
