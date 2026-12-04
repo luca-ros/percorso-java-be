@@ -217,6 +217,11 @@ const CONCETTI = [
 
 /* risultato: "da solo", "con aiuto", "non finito", "in corso"   voto: 1-10 oppure null */
 const REGISTRO_BASE = [
+  { data: "2026-12-03", nome: "Rifiuto → DISPUTED (disputedAt, disputedBy)", risultato: "con aiuto", errore: "🔁 setDisputedAt(getDisputedAt()): il setter vuole il valore nuovo; new Player() invece del player loggato", voto: 5 },
+  { data: "2026-12-03", nome: "Chiamata a rejectMatch nel test", risultato: "con aiuto", errore: "🔁 Tipo al posto del valore nella chiamata", voto: 5 },
+  { data: "2026-12-03", nome: "Enum CloseReason e ResolveAction", risultato: "con aiuto", errore: "Costanti non maiuscole; HttpStatus.CONTINUE al posto di CONFLICT", voto: 5 },
+  { data: "2026-12-03", nome: "Design: fonte unica di verità (vincitore dai set)", risultato: "da solo", errore: "", voto: 8 },
+  { data: "2026-12-03", nome: "Deploy con backup e colonna creata a mano", risultato: "con aiuto", errore: "🔁 Refuso nella colonna (escaleted)", voto: 7 },
   { data: "2026-12-02", nome: "Campi closedBy e conferme nell'Entity Match", risultato: "con aiuto", errore: "🔁 Colonna non in snake_case (closed_By, 3 volte)", voto: 5 },
   { data: "2026-12-02", nome: "Design degli stati della partita (arbitro esterno)", risultato: "da solo", errore: "", voto: 8 },
   { data: "2026-12-02", nome: "Test Postman di conferma e rifiuto (403, 409)", risultato: "con aiuto", errore: "🔁 PATCH su /start; URL https:/localhost8080 e /set/1", voto: 6 },
@@ -328,7 +333,7 @@ const VOTI_BASE = [
   { data: "2026-11-27", comprensione: 6.5, terminologia: 6, codice: null, chiarezza: 6 },
 ];
 
-const AGGIORNATO = "2026-12-02";
+const AGGIORNATO = "2026-12-03";
 </script>
 
 <script>
